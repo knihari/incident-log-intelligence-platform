@@ -1,8 +1,6 @@
-function countErrors(totalErrors) {
-    return totalErrors;
-}
-// Day 2: JavaScript Fundamentals
-// Mini Log Analyzer
+
+ // Day 2: JavaScript Fundamentals
+ // Mini Log Analyzer
 
 // 1. Store multiple application logs
 const logs = [
@@ -48,16 +46,21 @@ function displayLogs() {
     console.log("\nALL APPLICATION LOGS:");
 
     logs.forEach(log => {
-        console.log(log.id, log.service, log.level, log.message);
+        console.log(
+            log.id,
+            log.service,
+            log.level,
+            log.message
+        );
     });
 }
 
-// 3. Filter only error logs
+// 3. Filter only ERROR logs
 function getErrorLogs() {
     return logs.filter(log => log.level === "ERROR");
 }
 
-// 4. Count total error logs
+// 4. Count total ERROR logs
 function countErrors() {
     return getErrorLogs().length;
 }
@@ -71,15 +74,18 @@ function findService(serviceName) {
 function getServiceNames() {
     return logs.map(log => log.service);
 }
+
 // 7. Display results
 displayLogs();
+
 console.log("\nERROR LOGS:");
 console.log(getErrorLogs());
+
 console.log("\nTOTAL ERRORS:");
 console.log(countErrors());
+
 console.log("\nSEARCH RESULT:");
 console.log(findService("Payment Service"));
+
 console.log("\nSERVICE NAMES:");
 console.log(getServiceNames());
-const result = countErrors(5);
-console.log(result);
