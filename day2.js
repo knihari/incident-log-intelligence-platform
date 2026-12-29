@@ -71,23 +71,15 @@ function findService(serviceName) {
 function getServiceNames() {
     return logs.map(log => log.service);
 }
-
 // 7. Display results
 displayLogs();
-
 console.log("\nERROR LOGS:");
 console.log(getErrorLogs());
-
 console.log("\nTOTAL ERRORS:");
 console.log(countErrors());
-
 console.log("\nSEARCH RESULT:");
 console.log(findService("Payment Service"));
-
 console.log("\nSERVICE NAMES:");
 console.log(getServiceNames());
-
-
 const result = countErrors(5);
-
 console.log(result);
