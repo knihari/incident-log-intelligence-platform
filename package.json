@@ -1,0 +1,24 @@
+{
+  "name": "incident-log-intelligence-platform",
+  "version": "1.0.0",
+  "description": "This project is designed to collect, monitor and analyze software application logs.",
+  "main": "day2.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/knihari/incident-log-intelligence-platform.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/knihari/incident-log-intelligence-platform/issues"
+  },
+  "homepage": "https://github.com/knihari/incident-log-intelligence-platform#readme"
+}
